@@ -562,12 +562,8 @@
           "written": "c. 100 to 120"
         },
         {
-          "author": "Florus",
-          "title": "Epitome of Roman History",
-          "language": "la",
-          "written": "2nd century",
-          "covers": "753 BC to Augustus",
-          "freeEnglish": "E. S. Forster (Loeb, 1929)"
+          "work": "florus/epitome-of-roman-history",
+          "written": "2nd century"
         },
         {
           "author": "Julius Obsequens",

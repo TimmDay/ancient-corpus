@@ -665,6 +665,12 @@ describe("build", () => {
     )
   })
 
+  it("reads Florus by Forster's chapters, not the margin's older numbers", () => {
+    expect(read("florus/epitome-of-roman-history/forster/index.html")).toMatch(
+      /id="1\.4"[^>]*>[\s\S]*?The first arms which the Roman people took up/,
+    )
+  })
+
   it("reads Festus on Aurelian and Zenobia, in Latin and in Banchich and Meka's English", () => {
     expect(read("festus/breviarium/index.html")).toMatch(
       /id="24"[^>]*>[\s\S]*?Zenobia/,

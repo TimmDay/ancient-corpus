@@ -1,0 +1,61 @@
+{
+  "author": "Florus",
+  "title": "Epitome of Roman History",
+  "otherTitles": ["Epitoma de Tito Livio"],
+  "originalLanguage": "la",
+  "writtenYearEarliest": null,
+  "writtenYearLatest": null,
+  "coversYearEarliest": -753,
+  "coversYearLatest": -25,
+  "locatorFormat": "book.chapter, e.g. 2.34; a section, e.g. 2.34.64, lands on its chapter",
+  "slugAliases": ["florus/epitome"],
+  "locatorAliases": {},
+  "editions": [
+    {
+      "slug": "forster-latin",
+      "preferred": true,
+      "language": "la",
+      "title": "Epitoma de Tito Livio",
+      "editor": "E. S. Forster",
+      "publicationYear": 1929,
+      "source": {
+        "name": "LacusCurtius (Bill Thayer)",
+        "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Florus/Epitome/1A*.html",
+        "archives": [
+          {
+            "file": "LacusCurtius-Florus.zip",
+            "sha256": "bae396dcb1b9148b2ae9e26c91ac1a587a171ee84ade5a416ae34f107efa6cad"
+          }
+        ],
+        "rights": "Public domain. E. S. Forster, Lucius Annaeus Florus: Epitome of Roman History, Loeb Classical Library (1929); LacusCurtius marks the text and translation as public domain."
+      },
+      "licence": "public-domain",
+      "importer": "lacuscurtius"
+    },
+    {
+      "slug": "forster",
+      "preferred": false,
+      "language": "en",
+      "title": "Epitome of Roman History",
+      "translator": "E. S. Forster",
+      "publicationYear": 1929,
+      "source": {
+        "name": "LacusCurtius (Bill Thayer)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Florus/Epitome/1A*.html",
+        "archives": [
+          {
+            "file": "LacusCurtius-Florus.zip",
+            "sha256": "bae396dcb1b9148b2ae9e26c91ac1a587a171ee84ade5a416ae34f107efa6cad"
+          }
+        ],
+        "rights": "Public domain. E. S. Forster, Lucius Annaeus Florus: Epitome of Roman History, Loeb Classical Library (1929); LacusCurtius marks the text and translation as public domain."
+      },
+      "licence": "public-domain",
+      "importer": "lacuscurtius",
+      "humanTranslation": {
+        "citation": "E. S. Forster, Florus (Loeb, 1929), on LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Florus/Epitome/home.html"
+      }
+    }
+  ]
+}
