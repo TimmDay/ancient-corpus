@@ -61,9 +61,25 @@ const ANCHORED: Record<string, string[]> = {
   ],
 }
 
-/** Works on one page, numbered by book and chapter. */
-const CHAPTERED: Record<string, string> = {
-  "Breviarium historiae Romanae": "eutropius_breviarium_2_text",
+/**
+ * Works numbered by book and chapter, on one page or several, and the title
+ * of what comes before Book 1.
+ */
+const CHAPTERED: Record<string, { pages: string[]; front: string }> = {
+  "Breviarium historiae Romanae": {
+    pages: ["eutropius_breviarium_2_text"],
+    front: "Dedication to Valens",
+  },
+  "Epitoma Historiarum Philippicarum": {
+    pages: [
+      "justinus_03_books01to10",
+      "justinus_04_books11to20",
+      "justinus_05_books21to30",
+      "justinus_06_books31to40",
+      "justinus_07_books41to44",
+    ],
+    front: "Justin's preface",
+  },
 }
 
 const options = {
@@ -81,7 +97,11 @@ export function importTertullian(
 ): ImportedEdition {
   const pages = readPages(onlyArchive(source))
   const chaptered = CHAPTERED[work]
-  if (chaptered) return importChaptered(pageNamed(pages, chaptered))
+  if (chaptered)
+    return importChaptered(
+      chaptered.pages.map((p) => pageNamed(pages, p)),
+      chaptered.front,
+    )
   const anchored = ANCHORED[work]
   if (anchored) return importAnchored(anchored.map((p) => pageNamed(pages, p)))
   const books = BOOKS[work]
@@ -163,14 +183,19 @@ export function importTertullian(
 }
 
 /**
- * One page of books and numbered chapters: a chapter runs from the paragraph
- * opening with its numeral to the next one, taking verse set apart with it.
+ * Pages of books and numbered chapters: a chapter runs from the paragraph
+ * opening with its numeral (Justin's in bold) to the next one, taking verse
+ * set apart with it. A book is an <h1> or <h3> "BOOK IX."; the translator's
+ * contents of each book, in small print or set in a blockquote, are
+ * Editorial matter, and so is what comes before Book 1.
  */
-function importChaptered($: CheerioAPI): ImportedEdition {
+function importChaptered(pages: CheerioAPI[], front: string): ImportedEdition {
   const divisions: Division[] = []
   const passages: Omit<Passage, "flags">[] = []
   const editorial: EditorialSection[] = []
-  const notes = readFootnotes($)
+  // Notes are numbered afresh on each page.
+  let notes = new Map<string, string>()
+  const frontNotes = new Map<string, string>()
   let book = ""
   let chapter: Omit<Passage, "flags"> | undefined
   const finish = () => {
@@ -181,66 +206,87 @@ function importChaptered($: CheerioAPI): ImportedEdition {
     chapter = undefined
   }
 
-  // The dedication to Valens, before Book 1, which the Latin edition leaves out.
+  // What comes before Book 1 (Eutropius' dedication to Valens, which the
+  // Latin edition leaves out; Justin's preface).
   const dedication: string[] = []
-  for (const el of $("h3, p").toArray()) {
-    const $el = $(el)
-    if ($el.hasClass("editorial")) break // "[Notes moved to the end …]"
-    const html = inlineHtml($, $el.contents(), options).trim()
-    const text = plainText(html)
-    if (el.name === "h3") {
-      const numeral = /^BOOK ([IVXL]+)\.$/.exec(text)?.[1]
-      if (!numeral) continue
-      finish()
-      book = String(romanToInt(numeral))
-      divisions.push({ locator: book, label: `Book ${book}` })
-      continue
-    }
-    if (!text || /^-+$/.test(text)) continue
-    if (!book) {
-      if (!/^Justin, Cornelius Nepos/.test(text))
-        dedication.push(`<p>${html}</p>`)
-      continue
-    }
-    // Watson's contents of the book: "Origin of Rome, I.----…"
-    if ($el.is(".small, .smallish")) {
-      editorial.push({
-        id: `ed-${editorial.length + 1}`,
-        title: `Watson's contents of Book ${book}`,
-        html: `<p>${html}</p>`,
-        notes: [],
-      })
-      continue
-    }
-    const opening = /^([IVXL]+)[.,]\s+/.exec(text)?.[1]
-    if (opening) {
-      finish()
-      const locator = `${book}.${romanToInt(opening)}`
-      chapter = {
-        locator,
-        headings: passages.some((p) => p.division === book)
-          ? []
-          : [{ kind: "division", html: `Book ${book}`, editorial: false }],
+  for (const $ of pages) {
+    finish()
+    notes = readFootnotes($)
+    if (!book) for (const [k, v] of notes) frontNotes.set(k, v)
+    // A later page opens with its own title before its first book.
+    let awaiting = book !== ""
+    for (const el of $("h1, h3, p").toArray()) {
+      const $el = $(el)
+      if ($el.hasClass("editorial")) break // "[Notes moved to the end …]"
+      const html = inlineHtml($, $el.contents(), options).trim()
+      const text = plainText(html)
+      if (el.name === "h1" || el.name === "h3") {
+        const numeral = /^BOOK ([IVXL]+)\.?$/.exec(text)?.[1]
+        if (!numeral) continue
+        finish()
+        awaiting = false
+        book = String(romanToInt(numeral))
+        divisions.push({ locator: book, label: `Book ${book}` })
+        continue
+      }
+      if (!text || /^-+$/.test(text) || awaiting) continue
+      if (!book) {
+        // The volume's title and the page's own.
+        if (
+          !/^(Justin, Cornelius Nepos|Justin, Epitome of Pompeius|EXTRACTED FROM)/.test(
+            text,
+          )
+        )
+          dedication.push(`<p>${html}</p>`)
+        continue
+      }
+      // Watson's contents of the book: "Origin of Rome, I.----…"
+      if ($el.is(".small, .smallish") || $el.closest("blockquote").length) {
+        editorial.push({
+          id: `ed-${editorial.length + 1}`,
+          title: `Watson's contents of Book ${book}`,
+          html: `<p>${html}</p>`,
+          notes: [],
+        })
+        continue
+      }
+      const opening = /^([IVXL]+)[.,]\s*/.exec(text)?.[1]
+      if (opening) {
+        finish()
+        const locator = `${book}.${romanToInt(opening)}`
+        chapter = {
+          locator,
+          headings: passages.some((p) => p.division === book)
+            ? []
+            : [{ kind: "division", html: `Book ${book}`, editorial: false }],
+          division: book,
+          blocks: [html.replace(/^(<b>)?\s*[IVXL]+[.,]\s*(<\/b>)?\s*/, "")],
+          notes: [],
+          text: "",
+        }
+        continue
+      }
+      // A book's first chapter can go unnumbered (Justin, Book 6).
+      chapter ??= {
+        locator: `${book}.1`,
+        headings: [
+          { kind: "division", html: `Book ${book}`, editorial: false },
+        ],
         division: book,
-        blocks: [html.replace(/^([IVXL]+)[.,]\s+/, "")],
+        blocks: [],
         notes: [],
         text: "",
       }
-      continue
+      chapter.blocks.push(html)
     }
-    if (!chapter)
-      throw new Error(
-        `Book ${book}: text before its first chapter: ${text.slice(0, 60)}`,
-      )
-    chapter.blocks.push(html)
   }
   finish()
   if (dedication.length)
     editorial.unshift({
       id: "ed-0",
-      title: "Dedication to Valens",
+      title: front,
       html: dedication.join(""),
-      notes: notesFor(dedication.join(" "), notes),
+      notes: notesFor(dedication.join(" "), frontNotes),
     })
   return { divisions, passages, editorial }
 }

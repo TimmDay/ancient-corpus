@@ -1,0 +1,473 @@
+{
+  "divisions": [
+    {
+      "locator": "1",
+      "label": "Book 1"
+    },
+    {
+      "locator": "2",
+      "label": "Book 2"
+    },
+    {
+      "locator": "3",
+      "label": "Book 3"
+    },
+    {
+      "locator": "4",
+      "label": "Book 4"
+    },
+    {
+      "locator": "5",
+      "label": "Book 5"
+    },
+    {
+      "locator": "6",
+      "label": "Book 6"
+    },
+    {
+      "locator": "7",
+      "label": "Book 7"
+    },
+    {
+      "locator": "8",
+      "label": "Book 8"
+    },
+    {
+      "locator": "9",
+      "label": "Book 9"
+    },
+    {
+      "locator": "10",
+      "label": "Book 10"
+    },
+    {
+      "locator": "11",
+      "label": "Book 11"
+    },
+    {
+      "locator": "12",
+      "label": "Book 12"
+    },
+    {
+      "locator": "13",
+      "label": "Book 13"
+    },
+    {
+      "locator": "14",
+      "label": "Book 14"
+    },
+    {
+      "locator": "15",
+      "label": "Book 15"
+    },
+    {
+      "locator": "16",
+      "label": "Book 16"
+    },
+    {
+      "locator": "17",
+      "label": "Book 17"
+    },
+    {
+      "locator": "18",
+      "label": "Book 18"
+    },
+    {
+      "locator": "19",
+      "label": "Book 19"
+    },
+    {
+      "locator": "20",
+      "label": "Book 20"
+    },
+    {
+      "locator": "21",
+      "label": "Book 21"
+    },
+    {
+      "locator": "22",
+      "label": "Book 22"
+    },
+    {
+      "locator": "23",
+      "label": "Book 23"
+    },
+    {
+      "locator": "24",
+      "label": "Book 24"
+    },
+    {
+      "locator": "25",
+      "label": "Book 25"
+    },
+    {
+      "locator": "26",
+      "label": "Book 26"
+    },
+    {
+      "locator": "27",
+      "label": "Book 27"
+    },
+    {
+      "locator": "28",
+      "label": "Book 28"
+    },
+    {
+      "locator": "29",
+      "label": "Book 29"
+    },
+    {
+      "locator": "30",
+      "label": "Book 30"
+    },
+    {
+      "locator": "31",
+      "label": "Book 31"
+    },
+    {
+      "locator": "32",
+      "label": "Book 32"
+    },
+    {
+      "locator": "33",
+      "label": "Book 33"
+    },
+    {
+      "locator": "34",
+      "label": "Book 34"
+    },
+    {
+      "locator": "35",
+      "label": "Book 35"
+    },
+    {
+      "locator": "36",
+      "label": "Book 36"
+    },
+    {
+      "locator": "37",
+      "label": "Book 37"
+    },
+    {
+      "locator": "38",
+      "label": "Book 38"
+    },
+    {
+      "locator": "39",
+      "label": "Book 39"
+    },
+    {
+      "locator": "40",
+      "label": "Book 40"
+    },
+    {
+      "locator": "41",
+      "label": "Book 41"
+    },
+    {
+      "locator": "42",
+      "label": "Book 42"
+    },
+    {
+      "locator": "43",
+      "label": "Book 43"
+    },
+    {
+      "locator": "44",
+      "label": "Book 44"
+    }
+  ],
+  "editorial": [
+    {
+      "id": "ed-0",
+      "title": "Justin's preface",
+      "html": "<p>AFTER many Romans,<sup class=\"nref\"><a href=\"#n-watson-ed-0-1\" id=\"r-watson-ed-0-1\">1</a></sup> men even of consular dignity, had committed the acts of their countrymen to writing in Greek, a foreign language, <sup class=\"nref\"><a href=\"#n-watson-ed-0-2\" id=\"r-watson-ed-0-2\">2</a></sup> Trogus Pompeius, a man of eloquence equal to that of the ancients, <sup class=\"nref\"><a href=\"#n-watson-ed-0-3\" id=\"r-watson-ed-0-3\">3</a></sup> whether prompted by a desire to emulate their glory, or charmed by the variety and novelty of the undertaking, composed the history of Greece, and of the whole world, in the Latin tongue, in order that, as our actions might be read in Greek, so those of the Greeks might be read in our language; attempting a work that demanded extraordinary resolution and labour. For when, to most authors who write the history only of particular princes or nations, their task appears an affair of arduous effort, must not Trogus Pompeius, in attempting the whole world, seem to have acted with a boldness like that of Hercules, since in his books are contained the actions of all ages, monarchs, nations, and people? All that the historians of Greece had undertaken separately, according to what was suitable to each, Trogus Pompeius, omitting only what was useless, has put together in one narration, everything being assigned to its proper period, and arranged in the regular order of events. From these forty-four volumes therefore (for such was the number that he published), I have extracted, during the leisure that I enjoyed in the city, whatever was most worthy of being known; and, rejecting such parts as were neither attractive for the pleasure of reading, nor necessary by way of example, have formed, as it were, a small collection of flowers, that those who are acquainted with the history of Greece might have something to refresh their memories, and those who are strangers to it something for their instruction. This work I have sent to you, <sup class=\"nref\"><a href=\"#n-watson-ed-0-4\" id=\"r-watson-ed-0-4\">4</a></sup> not so much that it may add to your knowledge, as that it may receive your correction; and that, at the same time, the account of my leisure, of which Cato thinks that an account must be given, may stand fair with you. For your approbation is sufficient for me for the present, with the expectation of receiving from posterity, when the malice of detraction has died away, an ample testimony to my diligence.</p>",
+      "notes": [
+        {
+          "id": "watson-ed-0-1",
+          "html": "Among these were Aulus Albinus, consul A.U.C. 602, Cic. Brut. c. 21; Aul. Gell. xi. 8; Lucius Cincius, mentioned by Dionys. Halicarn. i. 6; Caius Julius a senator, Liv. Epit. liii.; Lucius Lucullus, consul A.U.C. 679, Cic. Acad. ii. l; and Cicero, who sent an account of his consulship (A.U.C. 690) written in Greek to his friend Atticus; Ep. ad Att.i. 19<i>.---- Wetzel</i>",
+          "label": "1"
+        },
+        {
+          "id": "watson-ed-0-2",
+          "html": "<i>Graeco peregrinoque sermone</i>.] Greek, and <i>therefore </i>foreign, not Latin.---- <i>Wetzel.</i>",
+          "label": "2"
+        },
+        {
+          "id": "watson-ed-0-3",
+          "html": "<i>Vir priscae eloquenticae</i>.] More literally, \"A man of ancient eloquence.\"",
+          "label": "3"
+        },
+        {
+          "id": "watson-ed-0-4",
+          "html": "<i>Ad te</i>.] In the editions before that of Bongarsius, 1581, the words <i>Marce Antonine </i>followed <i>te, </i>but as they did not appear in the manuscripts which Bongarsius consulted, he omitted them. They are generally supposed to have been inserted by some editor or editors, who confounded Justin the historian with Justin Martyr, who lived in the reign of Antoninus. At what time Justin the historian lived is uncertain. See the biographical notice prefixed. But Pontanus and Isaac Vossius argued for the words being retained; and Scheffer, observing that the oldest editions, and that of Bongarsius himself, based on at least eight manuscripts, have <i>Quod ad te non cognoscendi magis quam emendandi causa transmisi, </i>would read, <i>Quod ad te non tam cognoscendi, Marce Antonine Caesar, quam emendandi, &amp;c., </i>supposing <i>magis </i>to be a corruption of M. A. C., the first letters of the emperor's names.",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "ed-1",
+      "title": "Watson's contents of Book 1",
+      "html": "<p>The monarchy of the Assyrians, Ninus, I.----Semiramis, II. ----Sardanapalus, III.----The monarchy of the Medes; Astyages, IV.----The youth of Cyrus, V.----He becomes king, VI.----His victory over Croesus; Candaules and Gyges, VII.----Expedition of Cyrus against the Scythians; his death, VIII.----Cambyses; the Magi; Otanes, IX.----Darius, the son of Hystaspes, X.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-2",
+      "title": "Watson's contents of Book 2",
+      "html": "<p>Account of the Scythians and their actions, I., II., III.----The Amazons, IV.----The war of the Scythians with their slaves; the expeditions of Darius against the Scythians and Ionians, V.----The Athenians, and Solon, VI., VII.----Pisistratus, VIII.----Hippias, being exiled, brings the Persians against Greece; the battle of Marathon; Miltiades, IX.----The sons of Darius; Xerxes invades Greece, X.----Leonidas at Thermopylae, XI.----The battle of Salamis, XII.----Mardonius; the flight of Xerxes, XIII.----The battle of Plataeae, XIV.----The walls of Athens; Pausanias; Aristides; Cimon, XV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-3",
+      "title": "Watson's contents of Book 3",
+      "html": "<p>Death of Xerxes; Artaxerxes; Artabanus, I.----Origin of the wars between the Athenians and Lacedaemonians; Lycurgus and the Spartan polity, II. III.----First and second wars between the Spartans and Messenians, IV., V.----Third war; commencement of the Peloponnesian war, VI. ---- Continuation of it, Pericles, VII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-4",
+      "title": "Watson's contents of Book 4",
+      "html": "<p>Sicily; Aetna; Scylla and Charybdis, I.----Ancient inhabitants of Sicily, II.----Dissension between Rhegium and Himera; the Athenians successful in Sicily at first, III.----The Syracusans seek aid from the Lacedaemonians; the progress of the war, IV.----Utter defeat of the Athenians, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-5",
+      "title": "Watson's contents of Book 5",
+      "html": "<p>Alcibiades banished from Athens; joins the Lacedaemonians, I.----Changes sides, defeats the Lacedaemonians, and returns to Athens II.-IV.----Defeated by Lysander, and goes into voluntary exile, V ----Lysander defeats Conon, VI.----Athens surrenders to Lysander who appoints the thirty tyrants; death of Alcibiades, VII. VIII. ----Theramenes, one of the tyrants, killed; Thrasybulus overthrows the tyrants; his act of oblivion, IX. X.----Death of Darius; Expedition of Cyrus, and his death; Artaxerxes established on the throne, XI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-6",
+      "title": "Watson's contents of Book 6",
+      "html": "<p>The Lacedaemonians aspire to conquer Asia; the command of the Persian fleet given to Conon, I.----Agesilaus is general of the Lacedaemonians; acts of Conon, II.----Battle between Conon and Pisander; the Lacedaemonians defeated, III.----Agesilaus supports the declining fortune of the Lacedaemonians, IV.----Iphicrates and Conon; the Athenians repair their city, V.----Peace proclaimed by the king of Persia throughout Greece; the Lacedaemonians break it, VI.----The Thebans attack the Lacedaemonians; the battle of Mantinea, VII.----Epaminondas, VIII.----State of Greece after his death, IX.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-7",
+      "title": "Watson's contents of Book 7",
+      "html": "<p>Ancient state of Macedonia, I.----Family of Perdiccas, II.----Persian ambassadors punished at the court of Amyntas; Bubares the Persian, III.----Family of Amyntas, IV.----Youth and education of Philip; commencement of his reign, V. VI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-8",
+      "title": "Watson's contents of Book 8",
+      "html": "<p>War between the Thebans and Phocians, I.----The Thebans bring Philip against the Phocians; the Athenians take precautions for their defence, II.----Philip harasses Greece, takes possession of Cappadocia, destroys Olynthus; his acts in Thrace, III.----He deceives the Athenians, Boeotians, Thessalians, and Phocians, IV. ---- Oppresses the Phocians and other Greeks, V.----His machinations to strengthen his power, VI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-9",
+      "title": "Watson's contents of Book 9",
+      "html": "<p>Philip besieges Byzantium, I.----His transactions with the Scythians; he defeats them, II.----Robbed of spoil by the Triballi; Defeats the Thebans and Athenians, III.----His treatment of them, IV.----Settles the affairs of Greece, in order to an invasion of Persia, V. ----Is killed by Pausanias, with the knowledge, as is supposed, of Olympias and Alexander, VI. VII.----His character, VIII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-10",
+      "title": "Watson's contents of Book 10",
+      "html": "<p>The sons of Artaxerxes conspire against him, and are put to death, I.----Causes of the conspiracy, II.----Darius Ochus; Darius Codomannus; end of the Persian monarchy, III.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-11",
+      "title": "Watson's contents of Book 11",
+      "html": "<p>Commencement of Alexander's reign; he prepares to invade Persia, I. II. ----Suppresses the seeds of revolt in Greece; destroys Thebes; banishes the Athenian orators, III. IV.----Sets out for Persia, V.----Battle of the Granicus, VI.----The Gordian knot, VII.----Alexander and his physician Philippus, VIII. Battle of Issus, IX.----Alexander becomes luxurious; takes Tyre, X.----Visits the oracle of Jupiter Ammon, XI.----Refuses peace to Darius, XII.----Battle of Arbela and its consequences, XIII. XIV.----Death of Darius Codomannus, XV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-12",
+      "title": "Watson's contents of Book 12",
+      "html": "<p>Greece resumes hostilities in Alexander's absence, I.----Expedition of Alexander, king of Epirus, into Italy; Scythia invaded, II.----Alexander's luxury; Thalestris; Alexander assumes the Persian dress, III.----Effects of his conduct on his troops; his mode of conciliating them, IV,----Parmenio and Philotas put to death; further conquests of Alexander; Bessus delivered up to justice, V.----Death of Clitus; Alexander's grief, VI.----Alexander's pride; his march to the east; his ardour to surpass Bacchus and Hercules, VII. ----Overcomes Porus, VIII. ---- His danger among the Sygambri; reaches the mouth of the Indus; marries Statira, IX. X.----His munificence; he suppresses a mutiny; death of Hephaestion, XI. XII.----Alexander poisoned by the contrivance of Antipater, XIII. XIV.----His death, XV.----His eulogy, XVI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-13",
+      "title": "Watson's contents of Book 13",
+      "html": "<p>Feelings of the Macedonians on the death of Alexander, I.----Opinions of the generals about a successor, II.----Mutiny among the infantry, III.----Aridaeus chosen king; the generals divide the provinces among them, IV.----The Aetolians and Athenians fight for the liberty of Greece; the services of Demosthenes, V.----Perdiccas defeats the Cappadocians; goes to war with Antigonus; conduct of Ptolemy, VI.----Account of Cyrene, VII.----Ptolemy goes to war with Perdiccas; acts of Eumenes, VIII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-14",
+      "title": "Watson's contents of Book 14",
+      "html": "<p>Conduct of Eumenes in the war with Antigonus, I.----Being unsuccessful, he flees to the Argyraspides, II.----They, being defeated, resolve to deliver Eumenes to Antigonus, III.----Eumenes addresses the army; he and the Argyraspides fall into the power of Antigonus, IV.----Proceedings of Cassander and Olympias, V.----Death of Olympias, VI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-15",
+      "title": "Watson's contents of Book 15",
+      "html": "<p>War of Antigonas against his opponents; defeat of his son Demetrius, I.----Cruelty of Cassander towards the family of Alexander the Great; successes of Antigonus, II.----Acts of Lysimachus, III.----Account of Seleucus; of Sandrocottus; death of Antigonus, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-16",
+      "title": "Watson's contents of Book 16",
+      "html": "<p>Antipater, son of Cassander, puts his mother to death; Demetrius Poliorcetes becomes master of Macedonia, I.----Demetrius is driven from Macedonia; deaths of Antipater and Cassander, II.----War between Pyrrhus and Lysimachus; account of the city Heraclea, in Pontus, III.----Tyranny of Clearchus there, IV.----Death of Clearchus; subsequent condition of Heraclea, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-17",
+      "title": "Watson's contents of Book 17",
+      "html": "<p>Fall of Lysimachia; Lysimachus kills his son; Seleucus declares war against him, I.----Death of Lysimachus; Seleucus killed by Ptolemy Ceraunus; Pyrrhus prepares to invade Italy, II.----History of<i> </i>Epirus, III.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-18",
+      "title": "Watson's contents of Book 18",
+      "html": "<p>War of Pyrrhus with, the Romans, I.----The Romans refuse aid from Carthage; make peace with Pyrrhus; send an embassy to Ptolemy Philadelphus; Cineas; Pyrrhus retires to Sicily, II.---- Account of Tyre; rise of Strato, III.----Dido leaves Tyre, IV.----Founds Carthage; its prosperity, V.----Iarbas; death of Dido; human sacrifices at Carthage, VI.----Disasters of the Carthaginians in Sardinia; mutiny of the army; Malchus; Carthalo, VII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-19",
+      "title": "Watson's contents of Book 19",
+      "html": "<p>Hasdrubal and Hamilcar, sons of Mago; Hasdrubal dies in Sardinia; war of the Carthaginians in Sicily, I.----The Carthaginians defeated in Sicily; Himilco succeeds Hamilcar; pestilence in the army, II. ----Return of Himilco to Carthage; his speech, and death, III.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-20",
+      "title": "Watson's contents of Book 20",
+      "html": "<p>Dionysius, tyrant of Syracuse, makes an expedition to Magna Graecia; Greek origin of many people of Italy, I.---- Of Metapontum; Crotona; Locri, II.----War between Crotona and Locri, III. ---- Pythagoras at Crotona; his death, IV.----Dionysius attacks Crotona; embassy of the Gauls to him; settlements of the Gauls in Italy; Dionysius recalled to Sicily; his death, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-21",
+      "title": "Watson's contents of Book 21",
+      "html": "<p>Dionysius the younger becomes tyrant of Syracuse, I.----His cruelties; is expelled from Syracuse, and received at Locri, II.----His conduct there; is driven from the place, and regains the government at Syracuse, III.----Usurpation of Hanno at Carthage; his death, IV. ----Dionysius is again driven from Syracuse, and leads a mean life at Corinth, V.----The Carthaginians are alarmed at the conquests of Alexander the Great; the unjust execution of Hamilcar, VI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-22",
+      "title": "Watson's contents of Book 22",
+      "html": "<p>Rise of Agathocles in Sicily, I.----Becomes master of Syracuse by the aid of Hamilcar, II.----His wars in Sicily, III.----The Carthaginians besiege Syracuse; Agathocles carries the war against them into Africa, IV.----His speech to his army, promising them the plunder of Carthage, V.----Superstition of the soldiers; Agathocles burns his ships, defeats the Carthaginians, and lays waste the country, VI. VII.----Returns to Sicily, and drives the Carthaginians from it; his farther proceedings, VIII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-23",
+      "title": "Watson's contents of Book 23",
+      "html": "<p>Agathocles goes to war with the Bruttii in Italy; some account of that people, I.----Agathocles returns to Sicily, and dies; Sicily again occupied by the Carthaginians, II.----Acts of Pyrrhus, king of Epirus, in Sicily and Italy, III.----History and character of Hiero, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-24",
+      "title": "Watson's contents of Book 24",
+      "html": "<p>Disturbances in Greece; war between Sparta and the Aetolians; end of disputes between the pretenders to the throne of Macedonia, I.----Marriage of Ptolemy and Arsinoë, and its consequences, II. III.----Irruption of the Gauls into Macedonia; incaution of Ptolemy, IV.----Defeat and death of Ptolemy; rise of Sosthenes, V. ----The Gauls march to Delphi; description of Delphi, VI.----The Gauls halt in sight of Delphi, and are cut off by the Greeks. VII. VIII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-25",
+      "title": "Watson's contents of Book 25",
+      "html": "<p>The Gauls, who had been left behind by Brennus, proceed to attack Antigonus Gonnatas, I. ---- Massacre of the Gauls; their valour; Gallograecia, II. ---- Pyrrhus, king of Epirus, expels Antigonus from Macedonia, III. ---- Pyrrhus goes to war with the Spartans, IV. ---- Is killed at Argos; his character, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-26",
+      "title": "Watson's contents of Book 26",
+      "html": "<p>The Peloponnesus given up to Antigonus; Aristotimus, tyrant of Elis, killed by Hellanicus, I.----Antigonus defeats the Gauls; Alexander, king of Epirus, drives him from Macedonia; Demetrius, the son of Antigonus, recovers it, and expels Alexander from Epirus, II. ----Alexander re-established on his throne; death of Magas, king of Cyrene; death of Demetrius, III.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-27",
+      "title": "Watson's contents of Book 27",
+      "html": "<p>Seleucus II., king of Syria, puts to death Berenice, his mother-in-law; Ptolemy Euergetes invades Syria, but is recalled home, I.----Seleucus recovers himself, and makes war on Ptolemy unsuccessfully; he calls to his aid his brother Antiochus, surnamed Hierax, II.----Antiochus, defeated by Eumenes and Seleucus, takes to flight; deaths of Antiochus and Seleucus, III.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-28",
+      "title": "Watson's contents of Book 28",
+      "html": "<p>Proceedings in Epirus; the Acarnanians request aid from the Romans against the Aetolians, I.----Reply of the Aetolians to the Roman ambassadors, II.----Extinction of the royal race in Epirus; death of Demetrius in Macedonia, and administration of Antigonus Doson, III.----War of Antigonus with Sparta; Cleomenes, king of Sparta, seeks refuge in Egypt, and is killed there; death of Antigonus, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-29",
+      "title": "Watson's contents of Book 29",
+      "html": "<p>Changes in the kingdoms of Syria, Cappadocia, Egypt; Lycurgus at Sparta; Hannibal at Carthage; conduct of Philip, who attacks the Aetolians, I.----Philip, persuaded by Demetrius, king of Illyria, resolves to go to war with the Romans, and makes peace with the Aetolians, II.----His professed motives, III.----He commences hostilities, and is ignominiously compelled to make peace, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-30",
+      "title": "Watson's contents of Book 30",
+      "html": "<p>War between Antiochus III. and Ptolemy Philopator; treaty of peace; licentiousness of Ptolemy, I.----His bad government; at his death his son is placed under the guardianship of the Romans, II.----Rupture between Philip and the Romans, III.----Philip is defeated by Flamininus, and makes peace on humiliating terms; the Aetolians stimulate Antiochus to make war on the Romans, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-31",
+      "title": "Watson's contents of Book 31",
+      "html": "<p>Commencement of the war between Antiochus and the Romans; Flamininus is commissioned to act against Nabis, I.----Hannibal flees from Carthage, and takes refuge with Antiochus, II.----Nabis is conquered; conduct of the Achaean league; Hannibal's advice to Antiochus, III.----Antiochus incites the Carthaginians to go to war with the Romans; the Romans make Antiochus suspicious of Hannibal, IV.----Hannibal's further counsel to Antiochus, V.----Antiochus defeated, VI.----He rejects the conditions of peace offered him by the Romans, VII.----Is defeated again, and accepts them, VIII.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-32",
+      "title": "Watson's contents of Book 32",
+      "html": "<p>The Aetolians are deprived of their liberty by the Romans; war between the Messenians and Achaeans; death of Philopoemen; defeat of the Messenians, I.----Death of Antiochus; Philip oppresses Greece; the Romans pardon him for the sake of his son Demetrius; Demetrius killed through the artifices of his brother Perseus, II.----Death of Philip; Emigration of the Gauls; the Tectosages, Istrians, Dacians, III.----Prusias, assisted by Hannibal, defeats Eumenes; death of Hannibal, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-33",
+      "title": "Watson's contents of Book 33",
+      "html": "<p>War of the Romans with Perseus, I.----Perseus defeated and made prisoner; treatment of Macedonia and Aetolia by the Romans, II.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-34",
+      "title": "Watson's contents of Book 34",
+      "html": "<p>The Romans make war on the Achaeans, I.----Defeat of the Achaeans; Corinth demolished; affairs in Egypt; Ptolemy Philometor requests aid from Rome, II.----Embassy from the Romans to Antiochus Epiphanes; his death; he is succeeded by his brother Demetrius Soter, III.----Prusias, king of Bithynia, killed by his son Nicomedes, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-35",
+      "title": "Watson's contents of Book 35",
+      "html": "<p>Demetrius Soter, king of Syria, dethroned and killed by Alexander Bala, I.----His death avenged by his son Demetrius Nicator, II.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-36",
+      "title": "Watson's contents of Book 36",
+      "html": "<p>Demetrius Nicator made prisoner by the Parthians; rise and fall of Trypho; Antiochus Sidetes subdues the Jews, I.----Origin of the Jews; their departure from Egypt, II.----Account of Palestine; conquerors of the Jews, III.----Character of Attalus of Pergamus; he bequeaths his kingdom to the Romans, who possess themselves of it in spite of Aristonicus, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-37",
+      "title": "Watson's contents of Book 37",
+      "html": "<p>The people of Marseilles entreat the Romans in behalf of Phocaea; affairs in Asia, Cappadocia, and Pontus, I.----Of Mithridates, II.----His conquests, III.----His invasion of Paphlagonia; his rupture with the Romans, IV.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-38",
+      "title": "Watson's contents of Book 38",
+      "html": "<p>Mithridates takes possession of Cappadocia, I.----Disputes between him and Nicomedes; the senate take from them Cappadocia and Paphlagonia, II.----Mithridates forms an alliance with Tigranes; invades Asia, and defeats the Romans and Nicomedes, III.----Speech of Mithridates to his army, IV. V. VI. VII.----Cruelties and excesses of Ptolemy Physcon; he is expelled from Egypt by his subjects, VIII.----Demetrius Nicator, king of Syria, made prisoner by the Parthians, IX.----Antiochus Sidetes, brother of Demetrius, falls in war against the Parthians; Demetrius regains his throne, X.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-39",
+      "title": "Watson's contents of Book 39",
+      "html": "<p>Demetrius dethroned by a pretender named Zabinas; his death; state of his family, I.----Zabinas killed by Antiochus Grypus; a new pretender, Antiochus of Cyzicus, II.----Death of Ptolemy Physcon; state of Egypt and Syria; Antiochus of Cyzicus dethrones his brother Grypus, III.---- Cleopatra drives Ptolemy Lathyrus from Egypt, and places on the throne Ptolemy Alexander, by whom she is killed, IV.-----Ptolemy Alexander driven from Egypt; Lathyrus recalled; Ptolemy Apion, king of Cyrene, bequeaths his dominions to the Romans; desolation of Egypt and Syria, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-40",
+      "title": "Watson's contents of Book 40",
+      "html": "<p>The Syrians choose Tigranes, king of Armenia, to be their king, I.----A great earthquake in Syria; Syria made a Roman province, II.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-41",
+      "title": "Watson's contents of Book 41",
+      "html": "<p>Origin and growth of the power of the Parthians, I.----Their manners, mode of fighting, and religion, II., III.----Their history to the death of Alexander the Great, IV.----Nature of their country; reign of Arsaces; his successors, V.----State of the Bactrians under Eucratides; victories of the Parthians, VI.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-42",
+      "title": "Watson's contents of Book 42",
+      "html": "<p>Phraates, king of the Parthians, is killed by the Greeks in his army, I.----The Parthians make war on Armenia; early history of Armenia, II.----Jason; Armenius; source of the Tigris, III.----Continuation of the history of Parthia; reign of Orodes, IV.----Phraates; Tiridates; relics of the armies of Crassus and Antony given up to Augustus, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-43",
+      "title": "Watson's contents of Book 43",
+      "html": "<p>Early age of Italy, I.----Birth and youth, of Romulus and Remus, II.----Foundation of Rome; of Marseilles, III.----History of Marseilles, IV.----Wars and successes of the Massilians; friendship between, them and the Romans; family of Trogus Pompeius, V.</p>",
+      "notes": []
+    },
+    {
+      "id": "ed-44",
+      "title": "Watson's contents of Book 44",
+      "html": "<p>Geographical description of Spain, I.----Manners and customs of the Spaniards; Viriatus, II.---- Of Lusitania and Gallaecia, III.----Habis; Geryon, IV.----The Carthaginians in Spain; the country reduced by Augustus into a Roman province, V.</p>",
+      "notes": []
+    }
+  ]
+}

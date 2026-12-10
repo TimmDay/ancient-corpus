@@ -1,0 +1,277 @@
+{
+  "author": "Justin",
+  "title": "Epitoma Historiarum Philippicarum",
+  "otherTitles": ["Epitome of Pompeius Trogus", "History of the World"],
+  "originalLanguage": "la",
+  "writtenYearEarliest": null,
+  "writtenYearLatest": null,
+  "coversYearEarliest": null,
+  "coversYearLatest": -20,
+  "locatorFormat": "book.chapter, e.g. 41.1; a section, e.g. 41.1.10, lands on its chapter",
+  "slugAliases": ["justin/epitome-of-pompeius-trogus"],
+  "locatorAliases": {},
+  "editions": [
+    {
+      "slug": "latin-library",
+      "preferred": true,
+      "language": "la",
+      "title": "Historiarum Philippicarum in Epitomen Redacti",
+      "source": {
+        "name": "The Latin Library",
+        "url": "https://www.thelatinlibrary.com/justin.html",
+        "archives": [
+          {
+            "file": "Justin-1-LatinLibrary.zip",
+            "sha256": "7e94f35e1e7af10ea158db7a73377ccad7f9af8e538a216b3c7a8a907a298f94",
+            "url": "https://www.thelatinlibrary.com/justin/1.html"
+          },
+          {
+            "file": "Justin-2-LatinLibrary.zip",
+            "sha256": "c89b642c26648c37be4d2ff9263e0be8b98f399d664b75355acb87587ba440f4",
+            "url": "https://www.thelatinlibrary.com/justin/2.html"
+          },
+          {
+            "file": "Justin-3-LatinLibrary.zip",
+            "sha256": "a7f4e4b949fc3d474dbb3d33bdc2107b11b39b83745268f0e89923e56cb576f8",
+            "url": "https://www.thelatinlibrary.com/justin/3.html"
+          },
+          {
+            "file": "Justin-4-LatinLibrary.zip",
+            "sha256": "afca1b3c288fe12fd29b9a3b15ba924e0b0c3824e4576aaeea6bf8dde45b3436",
+            "url": "https://www.thelatinlibrary.com/justin/4.html"
+          },
+          {
+            "file": "Justin-5-LatinLibrary.zip",
+            "sha256": "cf4aaf771dee7047b85998c24d83e475730b2980b639e6a3d1c836a1b1fe3de3",
+            "url": "https://www.thelatinlibrary.com/justin/5.html"
+          },
+          {
+            "file": "Justin-6-LatinLibrary.zip",
+            "sha256": "718c2be458aebbda089b88d1d9cc63c8b298e5bbc02b018777626ed6541714d5",
+            "url": "https://www.thelatinlibrary.com/justin/6.html"
+          },
+          {
+            "file": "Justin-7-LatinLibrary.zip",
+            "sha256": "80887897351e7b2857fb5328a6c55135c552dabce0b508fea7fe3de7404ebfbe",
+            "url": "https://www.thelatinlibrary.com/justin/7.html"
+          },
+          {
+            "file": "Justin-8-LatinLibrary.zip",
+            "sha256": "1163c2275cff00f689fdf041d601a9ec14fd60720e856bf48307ba6c2643b2b9",
+            "url": "https://www.thelatinlibrary.com/justin/8.html"
+          },
+          {
+            "file": "Justin-9-LatinLibrary.zip",
+            "sha256": "9580573ad960618adb675137d043d5ff71d1ee8961a227e68d692dab38058aed",
+            "url": "https://www.thelatinlibrary.com/justin/9.html"
+          },
+          {
+            "file": "Justin-10-LatinLibrary.zip",
+            "sha256": "c667c89fe9c84d0a422c83525b6230e99adf0accc4efb3896cf70ea2c61d4a68",
+            "url": "https://www.thelatinlibrary.com/justin/10.html"
+          },
+          {
+            "file": "Justin-11-LatinLibrary.zip",
+            "sha256": "6de888284c4e426a8f675a58e3dc41b618686bcf07cb9bef2c33f3e0566ad66e",
+            "url": "https://www.thelatinlibrary.com/justin/11.html"
+          },
+          {
+            "file": "Justin-12-LatinLibrary.zip",
+            "sha256": "7c143d778dbda7aebc15cd4c18999efb3d4ce8a664ee01c99b55fdf549f9bd06",
+            "url": "https://www.thelatinlibrary.com/justin/12.html"
+          },
+          {
+            "file": "Justin-13-LatinLibrary.zip",
+            "sha256": "fbb41be974b1885b8acba85bd84087214b09d9724696746010e785422c7df3a4",
+            "url": "https://www.thelatinlibrary.com/justin/13.html"
+          },
+          {
+            "file": "Justin-14-LatinLibrary.zip",
+            "sha256": "50c71ad0851f09029b318343aa1ba2f4149fea0e6cbf7ac9ed5dbde0dcaa7650",
+            "url": "https://www.thelatinlibrary.com/justin/14.html"
+          },
+          {
+            "file": "Justin-15-LatinLibrary.zip",
+            "sha256": "6eb7566c626e1bb0b2c98f1001ece9166032fae7d8a546f862bc89fd44a290a4",
+            "url": "https://www.thelatinlibrary.com/justin/15.html"
+          },
+          {
+            "file": "Justin-16-LatinLibrary.zip",
+            "sha256": "ec5a1d0dca9b5f4f80256fd9011bceee8b83585d2f568b7717b7876c9978414f",
+            "url": "https://www.thelatinlibrary.com/justin/16.html"
+          },
+          {
+            "file": "Justin-17-LatinLibrary.zip",
+            "sha256": "0c6ac51cf8a26b49d52cb68c9172b708af027dc43af98d8b49547dc684434a61",
+            "url": "https://www.thelatinlibrary.com/justin/17.html"
+          },
+          {
+            "file": "Justin-18-LatinLibrary.zip",
+            "sha256": "2139991e3ee7be57fad580584c6785791811c3127c7c922f9a61a836273168ed",
+            "url": "https://www.thelatinlibrary.com/justin/18.html"
+          },
+          {
+            "file": "Justin-19-LatinLibrary.zip",
+            "sha256": "e347b3edc3dc176cae3dd62e0cebe89a3939dff9aa66a1b05f9eb80cb153c0db",
+            "url": "https://www.thelatinlibrary.com/justin/19.html"
+          },
+          {
+            "file": "Justin-20-LatinLibrary.zip",
+            "sha256": "6357097df2ce70a827a633c09314d19b36facafde786355e959b40cc3e994adc",
+            "url": "https://www.thelatinlibrary.com/justin/20.html"
+          },
+          {
+            "file": "Justin-21-LatinLibrary.zip",
+            "sha256": "888a39d529d18acd19fd295a52c009d188cfef8b171ab9a8e815dd12daf1fa91",
+            "url": "https://www.thelatinlibrary.com/justin/21.html"
+          },
+          {
+            "file": "Justin-22-LatinLibrary.zip",
+            "sha256": "17041996be2a0be423ccf9a113e8d14fc65fa3809b5df112d2d68338498688ea",
+            "url": "https://www.thelatinlibrary.com/justin/22.html"
+          },
+          {
+            "file": "Justin-23-LatinLibrary.zip",
+            "sha256": "5ef119452a3bd7f33fb58a6cdea55201a629cbfc4915e279e185062983d0c895",
+            "url": "https://www.thelatinlibrary.com/justin/23.html"
+          },
+          {
+            "file": "Justin-24-LatinLibrary.zip",
+            "sha256": "cdd7996a708d4775d7f850b0b3c301151eaaf2598b96e2eeb248a21fb3d5e7fb",
+            "url": "https://www.thelatinlibrary.com/justin/24.html"
+          },
+          {
+            "file": "Justin-25-LatinLibrary.zip",
+            "sha256": "24364f5472388f76d1073de69ced9c939608ce2216e36d8c098728748bc71a45",
+            "url": "https://www.thelatinlibrary.com/justin/25.html"
+          },
+          {
+            "file": "Justin-26-LatinLibrary.zip",
+            "sha256": "cd903b06f23a7e98c68e286fe549d0d49a2ed6679a56201944265f709a1ea1c7",
+            "url": "https://www.thelatinlibrary.com/justin/26.html"
+          },
+          {
+            "file": "Justin-27-LatinLibrary.zip",
+            "sha256": "bbaec413bb0289f20f293783b214e9b9c649091d0cce180c366bcaf42582df07",
+            "url": "https://www.thelatinlibrary.com/justin/27.html"
+          },
+          {
+            "file": "Justin-28-LatinLibrary.zip",
+            "sha256": "577f926a74f6210837b1f3c2e2a914a66bd9da8be886107df28bb0b72fbd2789",
+            "url": "https://www.thelatinlibrary.com/justin/28.html"
+          },
+          {
+            "file": "Justin-29-LatinLibrary.zip",
+            "sha256": "6a606b6ba0a00c32c6fdbb98423b741271cb9eff93b1950ff4d7ccb6009a0c2b",
+            "url": "https://www.thelatinlibrary.com/justin/29.html"
+          },
+          {
+            "file": "Justin-30-LatinLibrary.zip",
+            "sha256": "f81b85fff61f120a47637a0aca6be2393ade00d79c28b83c6d5b36709c01facd",
+            "url": "https://www.thelatinlibrary.com/justin/30.html"
+          },
+          {
+            "file": "Justin-31-LatinLibrary.zip",
+            "sha256": "10a67e553459cff193860166512d056b6919af9bd94836b6b7e03d5e9f4696ad",
+            "url": "https://www.thelatinlibrary.com/justin/31.html"
+          },
+          {
+            "file": "Justin-32-LatinLibrary.zip",
+            "sha256": "b2d4cba105ed1fcd8aacf3572c0425a47eddff751b384bfe7b077239fe77aa0e",
+            "url": "https://www.thelatinlibrary.com/justin/32.html"
+          },
+          {
+            "file": "Justin-33-LatinLibrary.zip",
+            "sha256": "e2b3bed016f3e02af9f6ec470ba3826bcae00841e789ca435dd155ecbbc02972",
+            "url": "https://www.thelatinlibrary.com/justin/33.html"
+          },
+          {
+            "file": "Justin-34-LatinLibrary.zip",
+            "sha256": "0ff65a37318d5b237bc4b1789859a2cd65ca16e0f85857e48d2b732fafaead6e",
+            "url": "https://www.thelatinlibrary.com/justin/34.html"
+          },
+          {
+            "file": "Justin-35-LatinLibrary.zip",
+            "sha256": "ea425ca96ad5526a4244502746245e960deb844876e3d9ccacf156923ee358b4",
+            "url": "https://www.thelatinlibrary.com/justin/35.html"
+          },
+          {
+            "file": "Justin-36-LatinLibrary.zip",
+            "sha256": "c28cc36fe6a7bbeb9b407a3904c7d7fc646a19ebaed9fc2a0dfe576a45fda427",
+            "url": "https://www.thelatinlibrary.com/justin/36.html"
+          },
+          {
+            "file": "Justin-37-LatinLibrary.zip",
+            "sha256": "af52793563d1bb70b97c72a8651664dbafd1127a127db7a8d739453545cef9ad",
+            "url": "https://www.thelatinlibrary.com/justin/37.html"
+          },
+          {
+            "file": "Justin-38-LatinLibrary.zip",
+            "sha256": "31b66b23ab8dea27642735ce7a6ae05804afb80ce1424c26cd02b08384f32a69",
+            "url": "https://www.thelatinlibrary.com/justin/38.html"
+          },
+          {
+            "file": "Justin-39-LatinLibrary.zip",
+            "sha256": "3cc594dcbad5fe2501863a76bed29c45d9c7d6ce39232360b7a3f1c86f3d7214",
+            "url": "https://www.thelatinlibrary.com/justin/39.html"
+          },
+          {
+            "file": "Justin-40-LatinLibrary.zip",
+            "sha256": "fc1f707b87d912e110fee547824df77a4d8db4fcbbcf3419f5f6ca91d96486ab",
+            "url": "https://www.thelatinlibrary.com/justin/40.html"
+          },
+          {
+            "file": "Justin-41-LatinLibrary.zip",
+            "sha256": "7dddc14e094c779f12601a8e03c3736a56f567c430cd5f00fa9a242275cb2efe",
+            "url": "https://www.thelatinlibrary.com/justin/41.html"
+          },
+          {
+            "file": "Justin-42-LatinLibrary.zip",
+            "sha256": "55afe74a631ec64364cb0eed042b68e5f63816e0fe3f5b1d117db8f084f0770d",
+            "url": "https://www.thelatinlibrary.com/justin/42.html"
+          },
+          {
+            "file": "Justin-43-LatinLibrary.zip",
+            "sha256": "1dc6367cbba33c6c77c3f554ea0ccf18d7f9ae963f8a6f5101610482777bd170",
+            "url": "https://www.thelatinlibrary.com/justin/43.html"
+          },
+          {
+            "file": "Justin-44-LatinLibrary.zip",
+            "sha256": "88491cff4370367a0ead594a5869909f3d6eda13fa0ed0322b2677c0a1090b90",
+            "url": "https://www.thelatinlibrary.com/justin/44.html"
+          }
+        ],
+        "rights": "The Latin text is public domain; The Latin Library names no edition and claims no rights in it"
+      },
+      "licence": "public-domain",
+      "importer": "latinlibrary",
+      "pagePerDivision": true
+    },
+    {
+      "slug": "watson",
+      "preferred": false,
+      "language": "en",
+      "title": "Justin's History of the World, Extracted from Trogus Pompeius",
+      "translator": "John Selby Watson",
+      "publicationYear": 1853,
+      "source": {
+        "name": "tertullian.org (Roger Pearse)",
+        "url": "https://www.tertullian.org/fathers/justinus_03_books01to10.htm",
+        "archives": [
+          {
+            "file": "Justin-Watson-tertullian.zip",
+            "sha256": "3ae6b658b7cebb5d6150440f1ef272508c2e0c96f62e19bbf2563df6c79f9c28"
+          }
+        ],
+        "rights": "Public domain. J. S. Watson, Justin, Cornelius Nepos, and Eutropius (Bohn's Classical Library, 1853; 1886 reprint), transcribed by Roger Pearse: \"All material on this page is in the public domain - copy freely.\""
+      },
+      "licence": "public-domain",
+      "importer": "tertullian",
+      "pagePerDivision": true,
+      "humanTranslation": {
+        "citation": "John Selby Watson, Justin, Cornelius Nepos, and Eutropius (Bohn, 1853), on tertullian.org",
+        "url": "https://www.tertullian.org/fathers/justinus_03_books01to10.htm"
+      }
+    }
+  ]
+}

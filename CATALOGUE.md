@@ -51,13 +51,13 @@ Last compared with the First1KGreek, Perseus and PHI catalogues: not yet.
 
 ## Alexander and the Hellenistic kingdoms
 
-| Work                                                      | Language | Written            | Covers                                                     | Status   | Original here | English here | Words | Free English          | Note |
-| --------------------------------------------------------- | -------- | ------------------ | ---------------------------------------------------------- | -------- | ------------- | ------------ | ----- | --------------------- | ---- |
-| Diodorus Siculus, _Library of History_                    | Greek    | c. 60 to 30 BC     | Mythical times to 60 BC; books 1–5 and 11–20 survive whole | not here |               |              |       | George Booth (1700)   |      |
-| Arrian, _Anabasis of Alexander_                           | Greek    | 2nd century        | 336 to 323 BC                                              | not here |               |              |       | E. J. Chinnock (1884) |      |
-| Quintus Curtius Rufus, _Histories of Alexander the Great_ | Latin    | 1st century        | 333 to 323 BC; books 1–2 lost                              | not here |               |              |       |                       |      |
-| Justin, _Epitome of Pompeius Trogus_                      | Latin    | 2nd to 4th century | Ninus to 20 BC                                             | not here |               |              |       | J. S. Watson (1853)   |      |
-| Polyaenus, _Stratagems_                                   | Greek    | c. 163             |                                                            | not here |               |              |       | R. Shepherd (1793)    |      |
+| Work                                                           | Language | Written            | Covers                                                     | Status    | Original here       | English here            | Words  | Free English          | Note |
+| -------------------------------------------------------------- | -------- | ------------------ | ---------------------------------------------------------- | --------- | ------------------- | ----------------------- | ------ | --------------------- | ---- |
+| Diodorus Siculus, _Library of History_                         | Greek    | c. 60 to 30 BC     | Mythical times to 60 BC; books 1–5 and 11–20 survive whole | not here  |                     |                         |        | George Booth (1700)   |      |
+| Arrian, _Anabasis of Alexander_                                | Greek    | 2nd century        | 336 to 323 BC                                              | not here  |                     |                         |        | E. J. Chinnock (1884) |      |
+| Quintus Curtius Rufus, _Histories of Alexander the Great_      | Latin    | 1st century        | 333 to 323 BC; books 1–2 lost                              | not here  |                     |                         |        |                       |      |
+| Justin, _Epitoma Historiarum Philippicarum_ (`justin/epitome`) | Latin    | 2nd to 4th century | to 20 BC                                                   | in corpus | yes (latin-library) | yes (John Selby Watson) | 60,588 |                       |      |
+| Polyaenus, _Stratagems_                                        | Greek    | c. 163             |                                                            | not here  |                     |                         |        | R. Shepherd (1793)    |      |
 
 ## Rome: the kings and the Republic
 
