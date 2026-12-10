@@ -28,7 +28,7 @@ import {
   type Passage,
 } from "../corpus.ts"
 import { notesFor } from "./gutenberg.ts"
-import { inlineHtml, onlyArchive, plainText } from "./gutenberg.ts"
+import { inlineHtml, onlyArchive, plainText, romanToInt } from "./gutenberg.ts"
 
 type Draft = Omit<Passage, "flags">
 
@@ -96,6 +96,12 @@ type Layout = {
   bySection?: boolean | "book"
   /** Between division and chapter in a Locator: `Hadrian 3`, or `2.89` with ".". */
   separator?: string
+  /**
+   * Chapters are the Roman numerals heading each one (`<h3><a id="IIII">`),
+   * not the older numbering in the margin (Florus: Forster's 1.4, not Jahn's
+   * I 10).
+   */
+  romanChapters?: boolean
 }
 
 const WORKS: Record<string, Layout> = {
@@ -133,6 +139,23 @@ const WORKS: Record<string, Layout> = {
         ],
       },
     ],
+  },
+  "Epitome of Roman History": {
+    folder: "Roman/Texts/Florus/Epitome",
+    parts: [
+      {
+        locator: "1",
+        label: "Book I",
+        pages: "ABCDEFGHIJKLM".split("").map((p) => `1${p}*`),
+      },
+      {
+        locator: "2",
+        label: "Book II",
+        pages: "ABCDEFGHI".split("").map((p) => `2${p}*`),
+      },
+    ],
+    separator: ".",
+    romanChapters: true,
   },
   "Historiae Romanae": {
     folder: "Roman/Texts/Velleius_Paterculus",
@@ -172,6 +195,7 @@ export function importLacusCurtius(
       const $ = pages.get(file)
       if (!$) throw new Error(`${file} is not in the intake archive`)
       if (config.bySection === "book") markPreface($)
+      if (config.romanChapters) markRomanChapters($)
       const read = readPage(
         $,
         part.locator,
@@ -353,6 +377,19 @@ export function readPage(
     if (/^\d+$/.test(label)) before.numbered++
     else before.lettered++
   return { passages, notes, labels }
+}
+
+/** Cuts chapters at the Roman numerals in the headings, and drops the margin's older chapter numbers. */
+function markRomanChapters($: CheerioAPI): void {
+  $("a.chapter").each((_, a) => {
+    a.attribs.class = "sec"
+  })
+  $("h3 a[id]").each((_, a) => {
+    const id = a.attribs.id ?? ""
+    if (!/^[IVXL]+$/.test(id)) return
+    const paragraph = $(a).closest("h3").nextAll("p").first()
+    paragraph.prepend(`<a class="chapter" name="${romanToInt(id)}"></a>`)
+  })
 }
 
 /** Marks a book's preface, the paragraphs before its first section, as section `pr`. */
