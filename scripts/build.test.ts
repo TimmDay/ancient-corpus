@@ -671,6 +671,15 @@ describe("build", () => {
     )
   })
 
+  it("reads Justin by book and chapter, the Latin Library's Latin and Watson's English", () => {
+    expect(read("justin/epitome/1/index.html")).toMatch(
+      /id="1\.1"[^>]*>[\s\S]*?Principio rerum gentium nationumque imperium/,
+    )
+    expect(read("justin/epitome/watson/38/index.html")).toMatch(
+      /id="38\.1"[^>]*>[\s\S]*?MITHRIDATES having commenced/,
+    )
+  })
+
   it("reads Festus on Aurelian and Zenobia, in Latin and in Banchich and Meka's English", () => {
     expect(read("festus/breviarium/index.html")).toMatch(
       /id="24"[^>]*>[\s\S]*?Zenobia/,

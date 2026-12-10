@@ -174,12 +174,8 @@
           "covers": "333 to 323 BC; books 1–2 lost"
         },
         {
-          "author": "Justin",
-          "title": "Epitome of Pompeius Trogus",
-          "language": "la",
-          "written": "2nd to 4th century",
-          "covers": "Ninus to 20 BC",
-          "freeEnglish": "J. S. Watson (1853)"
+          "work": "justin/epitome",
+          "written": "2nd to 4th century"
         },
         {
           "author": "Polyaenus",

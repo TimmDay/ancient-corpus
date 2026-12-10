@@ -1,0 +1,14 @@
+[
+  {
+    "op": "renumber",
+    "locator": "38.2",
+    "at": "MITHRIDATES having commenced",
+    "newLocator": "38.1"
+  },
+  {
+    "op": "accept",
+    "locator": "6.7",
+    "flag": "gap",
+    "reason": "Watson prints no chapter VIII of Book 6: its text runs on in chapter VII"
+  }
+]

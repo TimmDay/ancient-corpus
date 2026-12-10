@@ -20,7 +20,12 @@ import type {
   IntakeArchive,
   Passage,
 } from "../corpus.ts"
-import { escapeHtml, plainText, readIntakeHtml } from "./gutenberg.ts"
+import {
+  escapeHtml,
+  plainText,
+  readIntakeHtml,
+  romanToInt,
+} from "./gutenberg.ts"
 
 export function importLatinLibrary(source: EditionSource): ImportedEdition {
   if (source.archives.length === 1 && source.archives[0])
@@ -66,9 +71,23 @@ function chapters(
     passages.push(current)
   }
   for (const p of $("p").toArray() as Element[]) {
+    // Justin marks chapters in Roman numerals, "[XII]".
+    // From Book 3 on, Justin's "XII. " without brackets, which counts only as
+    // the next chapter: "C. Marius" opens a paragraph of Orosius.
+    const opening = /^\s*(?:\[(\d+|[IVXLC]+)\]|([IVXLC]+)\.\s)/.exec(
+      $(p).text(),
+    )
+    const bare = opening?.[2]
+    // A numeral the site leaves out (Justin 7.3) lets the next run ahead.
+    const last = Number(/\.?(\d+)$/.exec(current?.locator ?? "")?.[1] ?? 0)
+    const value = bare ? romanToInt(bare) : 0
+    const opensBare = !opening?.[1] && value > last && value <= last + 3
+    const marked = opening?.[1] ?? (opensBare ? bare : undefined)
     const anchor =
       $(p).children("a[name]").first().attr("name") ??
-      /^\s*\[(\d+)\]/.exec($(p).text())?.[1]
+      (marked && /^\d+$/.test(marked)
+        ? marked
+        : marked && String(romanToInt(marked)))
     if (anchor && /^\d+$/.test(anchor)) {
       start(anchor)
     } else if (/border/.test($(p).attr("class") ?? "")) {
@@ -87,7 +106,8 @@ function chapters(
       .text()
       .replace(/\s+/g, " ")
       .trim()
-      .replace(/^\[(?:\d+|Prologus|Praef\.)\] /, "")
+      .replace(/^\[(?:\d+|[IVXLC]+|Prologus|Praef\.)\] /, "")
+      .replace(opensBare ? /^[IVXLC]+\.\s/ : /^$/, "")
       // A paragraph inside a chapter opens with a broken tag, "17</sup></font>",
       // which leaves its section number as text.
       .replace(/^\d+ /, "")
