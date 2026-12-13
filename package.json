@@ -28,7 +28,8 @@
     "dev:drafts": "node scripts/dev.ts --drafts",
     "read": "node scripts/read.ts",
     "works": "node scripts/works.ts",
-    "pleiades": "node scripts/pleiades.ts"
+    "pleiades": "node scripts/pleiades.ts",
+    "place-candidates": "node scripts/place-candidates.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

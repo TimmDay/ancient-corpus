@@ -390,10 +390,16 @@ describe("build", () => {
     expect(read("how-to-use/index.html")).toMatch(
       /Place data comes from <a[^>]*>Pleiades<\/a>[\s\S]*CC BY 3\.0/,
     )
-    // A book with no Place references carries no popover.
-    expect(
-      read("zosimus/historia-nova/green-chaplin/2/index.html"),
-    ).not.toContain("place-popover")
+    // A Work with no name list carries no popover, and does not say its Places are marked.
+    const unmarked = read("orosius/historiae/1/index.html")
+    expect(unmarked).not.toContain("place-popover")
+    expect(unmarked).not.toContain("places-line")
+    expect(book1).toContain('class="places-line"')
+    // The name list marks every occurrence, in every book, and no button sits in another.
+    const book2 = read("zosimus/historia-nova/green-chaplin/2/index.html")
+    expect(book2).toContain('class="place-ref"')
+    expect(book2).not.toMatch(/class="place-ref"[^>]*>[^<]*<button/)
+    expect(book2).not.toContain("x-not-place")
     expect(read("zosimus/historia-nova/mendelssohn/1/index.html")).toContain(
       'data-place="pleiades:893976">Κτησιφῶντα</button>',
     )

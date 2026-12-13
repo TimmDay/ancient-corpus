@@ -18,11 +18,8 @@ import {
 } from "../annotations.ts"
 import { workDates, type CatalogueEntry } from "../catalogue.ts"
 import { flagExplanation } from "../flags.ts"
-import {
-  isMarked,
-  markPlaceReferences,
-  readPlaceReferences,
-} from "../place-references.ts"
+import { markPlaces, readPlaceNames } from "../place-names.ts"
+import { readPlaceReferences } from "../place-references.ts"
 import { readPlaces, readSnapshotSource } from "../places.ts"
 import { escapeHtml } from "../importers/gutenberg.ts"
 import {
@@ -203,14 +200,20 @@ export function workPages(
       : undefined,
   )
   const annotations = annotationsByLocator(readAnnotations(work), index)
-  const placeReferences = readPlaceReferences(work, edition, () => readPlaces())
-  const marked = markPlaceReferences(
+  const placeNames = readPlaceNames(work, () => readPlaces())
+  const marked = markPlaces(
     text.passages,
-    placeReferences,
+    readPlaceReferences(work, edition, () => readPlaces()),
+    placeNames,
+    edition.language,
     `${work.slug}/${edition.slug}`,
   )
   const markedAt = new Set(
-    placeReferences.filter(isMarked).map((r) => r.locator),
+    [...marked]
+      .filter(([, blocks]) =>
+        blocks.some((b) => b.includes('class="place-ref"')),
+      )
+      .map(([p]) => p.locator),
   )
   const author = work.author === "Unknown" ? "Anonymous" : work.author
   const otherTitles = work.otherTitles.length
@@ -270,6 +273,7 @@ ${toc}
 <h1>${isBook ? `<a class="work-title" href="${base}">${escapeHtml(work.title)}</a>` : escapeHtml(work.title)}</h1>
 ${isBook ? "" : otherTitles}
 <p class="edition-line">${escapeHtml(editionLine(edition))}. ${escapeHtml(languageName(edition.language))}.</p>
+${placeNames.length ? `<p class="places-line">Place names are marked: choose one to see it on a map. <a href="/how-to-use/#places">About the Places</a></p>` : ""}
 ${switcher}
 </header>
 ${humanTranslationLine(edition)}
@@ -775,7 +779,7 @@ function placesSection(): string {
   const snapshot = readSnapshotSource()
   return `<section class="howto" aria-labelledby="places">
 <h2 id="places">Places</h2>
-<p>A place name with a dotted underline opens a small map of where it is. Place data comes from <a href="https://pleiades.stoa.org/">Pleiades</a>, the gazetteer of the ancient world, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>${snapshot ? `, as published on ${escapeHtml(snapshot.date)}` : ""}. Maps by <a href="https://openfreemap.org/">OpenFreeMap</a>, from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> data.</p>
+<p>A place name with a dotted underline opens a small map of where it is. Place names are marked one Work at a time; a Work that has them says so under its title, and in other Works an unmarked name means only that we have not got to it yet. Place data comes from <a href="https://pleiades.stoa.org/">Pleiades</a>, the gazetteer of the ancient world, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>${snapshot ? `, as published on ${escapeHtml(snapshot.date)}` : ""}. Maps by <a href="https://openfreemap.org/">OpenFreeMap</a>, from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> data.</p>
 </section>`
 }
 
