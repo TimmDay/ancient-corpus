@@ -102,13 +102,15 @@ export function importPerseus(source: EditionSource): ImportedEdition {
  */
 export function importPerseusParagraphs(
   source: EditionSource,
+  /** Name a Passage by its chapter too, `4.5.2` (Strabo), where sections restart in each chapter. */
+  withChapter = false,
 ): ImportedEdition {
   const $ = readTei(onlyArchive(source))
   const divisions: Division[] = []
   const passages: Omit<Passage, "flags">[] = []
   // A file without Whiston's marks (Philo) makes every section a Passage.
   const marked = $('milestone[unit="Whiston_section"]').length > 0
-  const books = $('div[subtype="book"]').toArray()
+  const books = $('div[subtype="book" i]').toArray()
   const containers = books.length
     ? books
     : $('div[type="edition"], div[type="translation"]').toArray()
@@ -132,6 +134,7 @@ export function importPerseusParagraphs(
       headings = []
       pending = false
     }
+    let chapter = ""
     const walk = (el: AnyNode, section: string | undefined) => {
       if (el.type !== "tag") return
       for (const child of el.children) {
@@ -144,9 +147,12 @@ export function importPerseusParagraphs(
             subtype === "fragment" ||
             subtype === "card")
         ) {
-          const n = child.attribs.n ?? ""
+          const own = child.attribs.n ?? ""
           // An unnumbered section is the translator's appendix (White's Appian).
-          if (!n) continue
+          if (!own) continue
+          // The translators' summary of a book, and their notice (Strabo).
+          if (withChapter && /^(argument|notice)$/.test(chapter)) continue
+          const n = withChapter && chapter ? `${chapter}.${own}` : own
           // A milestone inside the section, before its text, also opens it here.
           const opens =
             !marked ||
@@ -184,6 +190,8 @@ export function importPerseusParagraphs(
           if (html) headings.push({ kind: "section", html, editorial: false })
           continue
         }
+        if (child.name === "div" && subtype === "chapter")
+          chapter = child.attribs.n ?? ""
         walk(child, section)
       }
     }

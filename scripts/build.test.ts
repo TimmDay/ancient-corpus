@@ -680,6 +680,12 @@ describe("build", () => {
     )
   })
 
+  it("reads Strabo section by section, in Meineke's Greek and Hamilton and Falconer's English", () => {
+    expect(read("strabo/geography/hamilton-falconer/4/index.html")).toMatch(
+      /id="4\.5\.2"[^>]*>[\s\S]*?There are four passages commonly used from the continent to the island/,
+    )
+  })
+
   it("reads Festus on Aurelian and Zenobia, in Latin and in Banchich and Meka's English", () => {
     expect(read("festus/breviarium/index.html")).toMatch(
       /id="24"[^>]*>[\s\S]*?Zenobia/,

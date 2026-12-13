@@ -1,0 +1,61 @@
+{
+  "author": "Strabo",
+  "title": "Geography",
+  "otherTitles": ["Γεωγραφικά"],
+  "originalLanguage": "grc",
+  "writtenYearEarliest": null,
+  "writtenYearLatest": null,
+  "locatorFormat": "book.chapter.section, e.g. 4.5.2",
+  "slugAliases": [],
+  "locatorAliases": {},
+  "editions": [
+    {
+      "slug": "meineke",
+      "preferred": true,
+      "language": "grc",
+      "title": "Γεωγραφικά",
+      "editor": "August Meineke",
+      "publicationYear": 1877,
+      "source": {
+        "name": "Perseus Digital Library (canonical-greekLit)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+        "archives": [
+          {
+            "file": "Strabo-tlg0099.tlg001.perseus-grc2-Perseus.zip",
+            "sha256": "f5096a5ca44e8d4b9284234a8cc7c072dc41777e5d5deb0554b73c377098114b"
+          }
+        ],
+        "rights": "Greek text (Teubner, 1877) public domain; the digital edition is © Trustees of Tufts University, available under CC BY-SA 4.0."
+      },
+      "licence": "cc-by-sa-4.0",
+      "importer": "perseus-sections",
+      "pagePerDivision": true
+    },
+    {
+      "slug": "hamilton-falconer",
+      "preferred": false,
+      "language": "en",
+      "title": "The Geography of Strabo",
+      "translator": "H. C. Hamilton and W. Falconer",
+      "publicationYear": 1854,
+      "source": {
+        "name": "Perseus Digital Library (canonical-greekLit)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml",
+        "archives": [
+          {
+            "file": "Strabo-tlg0099.tlg001.perseus-eng4-Perseus.zip",
+            "sha256": "b0a3889d99880f8a45eb2dad521eb8afefc6fd7fee6c6fb23d3364938147ba33"
+          }
+        ],
+        "rights": "Translation (Bohn, 1854–57) public domain; the digital edition is © Trustees of Tufts University, available under CC BY-SA 4.0."
+      },
+      "licence": "cc-by-sa-4.0",
+      "importer": "perseus-sections",
+      "pagePerDivision": true,
+      "humanTranslation": {
+        "citation": "H. C. Hamilton and W. Falconer, The Geography of Strabo (1854), from the Perseus Digital Library",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml"
+      }
+    }
+  ]
+}

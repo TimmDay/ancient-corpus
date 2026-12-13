@@ -1,0 +1,8 @@
+[
+  {
+    "op": "accept",
+    "locator": "7.fragments.41",
+    "flag": "gap",
+    "reason": "Neither edition has a fragment 42 of Book 7"
+  }
+]

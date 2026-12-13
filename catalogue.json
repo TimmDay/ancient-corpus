@@ -599,11 +599,8 @@
           "freeEnglish": "C. M. Hall (1923)"
         },
         {
-          "author": "Strabo",
-          "title": "Geography",
-          "language": "grc",
-          "written": "c. 7 BC to 23",
-          "freeEnglish": "H. C. Hamilton and W. Falconer (1854–57)"
+          "work": "strabo/geography",
+          "written": "c. 7 BC to 23"
         },
         {
           "work": "velleius-paterculus/historiae-romanae",
