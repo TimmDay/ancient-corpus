@@ -28,6 +28,7 @@ import {
   importJulian,
   importJulianCaesars,
 } from "./importers/julian.ts"
+import { importGutenbergChapters } from "./importers/gutenberg-chapters.ts"
 import { importLacusCurtius } from "./importers/lacuscurtius.ts"
 import { importLacusCurtiusVerse } from "./importers/lacuscurtius-verse.ts"
 import {
@@ -93,6 +94,7 @@ const IMPORTERS: Record<
     importResGestae(source, edition.language),
   "perseus-lines": importPerseusLines,
   "perseus-paragraphs": (source) => importPerseusParagraphs(source),
+  "gutenberg-chapters": (source) => importGutenbergChapters(source),
   "perseus-sections": (source) => importPerseusParagraphs(source, true),
   suetonius: importSuetonius,
   "suetonius-latin": (source) => importSuetoniusLatin(source),

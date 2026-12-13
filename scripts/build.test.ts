@@ -686,6 +686,12 @@ describe("build", () => {
     )
   })
 
+  it("reads Pausanias by book and chapter, in Spiro's Greek and Shilleto's English", () => {
+    expect(
+      read("pausanias/description-of-greece/shilleto/1/index.html"),
+    ).toMatch(/id="1\.1"[^>]*>[\s\S]*?promontory of Sunium/)
+  })
+
   it("reads Festus on Aurelian and Zenobia, in Latin and in Banchich and Meka's English", () => {
     expect(read("festus/breviarium/index.html")).toMatch(
       /id="24"[^>]*>[\s\S]*?Zenobia/,
