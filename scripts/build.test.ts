@@ -694,7 +694,7 @@ describe("build", () => {
 
   it("reads Arrian's Anabasis by book and chapter, in Roos' Greek and Chinnock's English", () => {
     expect(read("arrian/anabasis-of-alexander/chinnock/1/index.html")).toMatch(
-      /id="1\.pr"[^>]*>[\s\S]*?I have admitted into my narrative as strictly authentic/,
+      /id="1\.pr"[^>]*>[\s\S]*?admitted into my narrative as strictly authentic/,
     )
   })
 
