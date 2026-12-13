@@ -1,6 +1,8 @@
 // A Project Gutenberg translation that heads each chapter with
 // <h3 id="CHAPTER_4_12"> (book 4, chapter 12): Shilleto's Pausanias (Bohn,
-// 1886), in two volumes, an intake zip each in reading order. A Passage is a
+// 1886), in two volumes, an intake zip each in reading order; or with an
+// <h2> "BOOK IV." and <h3> "CHAPTER XII." and the chapter's title after it
+// (Chinnock's Arrian, 1884), the title kept as the chapter's heading. A Passage is a
 // chapter, `4.12`, its paragraphs the chapter's; a section Locator such as
 // `4.12.3` lands on it. Any other heading (the index, a volume's preface or
 // footnotes) ends the chapter before it. The translator's footnotes,
@@ -14,7 +16,14 @@ import type {
   ImportedEdition,
   Passage,
 } from "../corpus.ts"
-import { inlineHtml, notesFor, plainText, readIntakeHtml } from "./gutenberg.ts"
+import {
+  escapeHtml,
+  inlineHtml,
+  notesFor,
+  plainText,
+  readIntakeHtml,
+  romanToInt,
+} from "./gutenberg.ts"
 
 export function importGutenbergChapters(
   source: EditionSource,
@@ -42,10 +51,26 @@ export function importGutenbergChapters(
     }
     const own: Omit<Passage, "flags">[] = []
     let current: Omit<Passage, "flags"> | undefined
+    let named = ""
     for (const el of $("h2, h3, p").toArray()) {
       if (el.name !== "p") {
+        const heading = $(el).text().replace(/\s+/g, " ").trim()
+        const titled = /^BOOK ([IVXL]+)\.$/.exec(heading)?.[1]
+        if (titled) named = String(romanToInt(titled))
+        // An id, where the heading has one, names the chapter.
+        const byId = /^CHAPTER_(\d+)_(\d+)$/.exec(el.attribs.id ?? "")
+        const byText = byId
+          ? null
+          : /^CHAPTER ([IVXL]+)\.\s*(.*)$/.exec(heading)
+        // The author's own preface ("ARRIAN'S PREFACE."), before Book 1.
+        const preface = /^\S+['’]S PREFACE\.?$/.test(heading)
         const [, book, chapter] =
-          /^CHAPTER_(\d+)_(\d+)$/.exec(el.attribs.id ?? "") ?? []
+          byId ??
+          (byText
+            ? ["", named, String(romanToInt(byText[1] ?? ""))]
+            : preface
+              ? ["", "1", "pr"]
+              : [])
         if (!book || !chapter) {
           current = undefined
           continue
@@ -54,9 +79,26 @@ export function importGutenbergChapters(
         if (first) divisions.push({ locator: book, label: `Book ${book}` })
         current = {
           locator: `${book}.${chapter}`,
-          headings: first
-            ? [{ kind: "division", html: `Book ${book}`, editorial: false }]
-            : [],
+          headings: [
+            ...(first
+              ? [
+                  {
+                    kind: "division" as const,
+                    html: `Book ${book}`,
+                    editorial: false,
+                  },
+                ]
+              : []),
+            ...(byText?.[2]
+              ? [
+                  {
+                    kind: "section" as const,
+                    html: escapeHtml(byText[2]),
+                    editorial: true,
+                  },
+                ]
+              : []),
+          ],
           division: book,
           blocks: [],
           notes: [],
