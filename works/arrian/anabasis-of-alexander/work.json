@@ -1,0 +1,64 @@
+{
+  "author": "Arrian",
+  "title": "Anabasis of Alexander",
+  "otherTitles": ["Ἀλεξάνδρου Ἀνάβασις"],
+  "originalLanguage": "grc",
+  "writtenYearEarliest": null,
+  "writtenYearLatest": null,
+  "coversYearEarliest": -336,
+  "coversYearLatest": -323,
+  "locatorFormat": "book.chapter, e.g. 7.26; a section, e.g. 7.26.3, lands on its chapter",
+  "slugAliases": ["arrian/anabasis"],
+  "locatorAliases": {},
+  "editions": [
+    {
+      "slug": "roos",
+      "preferred": true,
+      "language": "grc",
+      "title": "Ἀλεξάνδρου Ἀνάβασις",
+      "editor": "A. G. Roos",
+      "publicationYear": 1907,
+      "source": {
+        "name": "Perseus Digital Library (canonical-greekLit)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0074/tlg001/tlg0074.tlg001.perseus-grc2.xml",
+        "archives": [
+          {
+            "file": "Arrian-tlg0074.tlg001.perseus-grc2-Perseus.zip",
+            "sha256": "2397eb36a7dc0c4a9d18c96c81362422c52bf6b4894c811ea0250f41434d887e"
+          }
+        ],
+        "rights": "Greek text (Teubner, 1907) public domain; the digital edition is © Trustees of Tufts University, available under CC BY-SA 4.0."
+      },
+      "licence": "cc-by-sa-4.0",
+      "importer": "perseus",
+      "pagePerDivision": true
+    },
+    {
+      "slug": "chinnock",
+      "preferred": false,
+      "language": "en",
+      "title": "The Anabasis of Alexander",
+      "translator": "E. J. Chinnock",
+      "publicationYear": 1884,
+      "source": {
+        "name": "Project Gutenberg #46976",
+        "url": "https://www.gutenberg.org/ebooks/46976",
+        "archives": [
+          {
+            "file": "Arrian-Chinnock-Gutenberg.zip",
+            "sha256": "690edecdd9a4a1b895fbf69035232d22a799567cf7510762ae1785d02b2ce72c",
+            "url": "https://www.gutenberg.org/cache/epub/46976/pg46976-images.html"
+          }
+        ],
+        "rights": "Public domain in the USA. E. J. Chinnock, The Anabasis of Alexander (Hodder and Stoughton, 1884)."
+      },
+      "licence": "public-domain-us",
+      "importer": "gutenberg-chapters",
+      "pagePerDivision": true,
+      "humanTranslation": {
+        "citation": "E. J. Chinnock, The Anabasis of Alexander (1884), from Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/46976"
+      }
+    }
+  ]
+}

@@ -159,12 +159,8 @@
           "freeEnglish": "George Booth (1700)"
         },
         {
-          "author": "Arrian",
-          "title": "Anabasis of Alexander",
-          "language": "grc",
-          "written": "2nd century",
-          "covers": "336 to 323 BC",
-          "freeEnglish": "E. J. Chinnock (1884)"
+          "work": "arrian/anabasis-of-alexander",
+          "written": "2nd century"
         },
         {
           "author": "Quintus Curtius Rufus",

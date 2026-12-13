@@ -692,6 +692,12 @@ describe("build", () => {
     ).toMatch(/id="1\.1"[^>]*>[\s\S]*?promontory of Sunium/)
   })
 
+  it("reads Arrian's Anabasis by book and chapter, in Roos' Greek and Chinnock's English", () => {
+    expect(read("arrian/anabasis-of-alexander/chinnock/1/index.html")).toMatch(
+      /id="1\.pr"[^>]*>[\s\S]*?admitted into my narrative as strictly authentic/,
+    )
+  })
+
   it("reads Festus on Aurelian and Zenobia, in Latin and in Banchich and Meka's English", () => {
     expect(read("festus/breviarium/index.html")).toMatch(
       /id="24"[^>]*>[\s\S]*?Zenobia/,
