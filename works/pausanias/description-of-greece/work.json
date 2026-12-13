@@ -5,8 +5,61 @@
   "originalLanguage": "grc",
   "writtenYearEarliest": null,
   "writtenYearLatest": null,
-  "locatorFormat": "book.chapter.section, e.g. 1.24.5",
+  "locatorFormat": "book.chapter, e.g. 1.18; a section, e.g. 1.18.6, lands on its chapter",
   "slugAliases": [],
   "locatorAliases": {},
-  "editions": []
+  "editions": [
+    {
+      "slug": "spiro",
+      "preferred": true,
+      "language": "grc",
+      "title": "Ἑλλάδος περιήγησις",
+      "editor": "Friedrich Spiro",
+      "publicationYear": 1903,
+      "source": {
+        "name": "Perseus Digital Library (canonical-greekLit)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-grc2.xml",
+        "archives": [
+          {
+            "file": "Pausanias-tlg0525.tlg001.perseus-grc2-Perseus.zip",
+            "sha256": "fa2d6a02f96c75ac35c4ae0cb305e2125b3b52f13be530217edec8868f8d1168"
+          }
+        ],
+        "rights": "Greek text (Teubner, 1903) public domain; the digital edition is © Trustees of Tufts University, available under CC BY-SA 4.0."
+      },
+      "licence": "cc-by-sa-4.0",
+      "importer": "perseus",
+      "pagePerDivision": true
+    },
+    {
+      "slug": "shilleto",
+      "preferred": false,
+      "language": "en",
+      "title": "Pausanias' Description of Greece",
+      "translator": "Arthur Richard Shilleto",
+      "publicationYear": 1886,
+      "source": {
+        "name": "Project Gutenberg #68946 and the volume after it",
+        "url": "https://www.gutenberg.org/ebooks/68946",
+        "archives": [
+          {
+            "file": "Pausanias-Greece-vol1-travel_guide.zip",
+            "sha256": "4164a2675d69f1147a6e98f9af59269374f9866cc68bbd21c5c9a3300fd6bec5"
+          },
+          {
+            "file": "Pausanias-Greece-vol2-travel_guide.zip",
+            "sha256": "73c783f2d1f241f8285994b59b0e0edfab002260188ae4c1d602ed28669bfce5"
+          }
+        ],
+        "rights": "Public domain in the USA. A. R. Shilleto, Pausanias' Description of Greece (Bohn's Classical Library, George Bell, 1886)."
+      },
+      "licence": "public-domain-us",
+      "importer": "gutenberg-chapters",
+      "pagePerDivision": true,
+      "humanTranslation": {
+        "citation": "A. R. Shilleto, Pausanias' Description of Greece (Bohn, 1886), from Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/68946"
+      }
+    }
+  ]
 }
