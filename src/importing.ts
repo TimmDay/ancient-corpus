@@ -92,7 +92,8 @@ const IMPORTERS: Record<
   "res-gestae": (source, _work, edition) =>
     importResGestae(source, edition.language),
   "perseus-lines": importPerseusLines,
-  "perseus-paragraphs": importPerseusParagraphs,
+  "perseus-paragraphs": (source) => importPerseusParagraphs(source),
+  "perseus-sections": (source) => importPerseusParagraphs(source, true),
   suetonius: importSuetonius,
   "suetonius-latin": (source) => importSuetoniusLatin(source),
   ammianus: (source) => importAmmianus(source),

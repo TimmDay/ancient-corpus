@@ -1,0 +1,14 @@
+[
+  {
+    "op": "accept",
+    "locator": "1.1.10",
+    "flag": "long",
+    "reason": "Hamilton and Falconer's section 10 runs on through sections Meineke numbers after it"
+  },
+  {
+    "op": "accept",
+    "locator": "7.fragments.41",
+    "flag": "gap",
+    "reason": "Neither edition has a fragment 42 of Book 7"
+  }
+]
