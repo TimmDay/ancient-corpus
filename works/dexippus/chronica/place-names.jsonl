@@ -1,0 +1,37 @@
+{"form":"Africa","language":"en","state":"resolved","place":"pleiades:775","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Alexandria","language":"en","state":"resolved","place":"pleiades:727070","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"in Egypt"}
+{"form":"Aquileia","language":"en","state":"resolved","place":"pleiades:187290","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Athens","language":"en","state":"resolved","place":"pleiades:579885","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Carpi","language":"en","state":"resolved","place":"pleiades:216752","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Carthage","language":"en","state":"resolved","place":"pleiades:314921","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Dyrrachium","language":"en","state":"resolved","place":"pleiades:481818","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Forum","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"only within Forum Transitorium"}
+{"form":"Histria","language":"en","state":"resolved","place":"pleiades:216839","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the city"}
+{"form":"Ister","language":"en","state":"resolved","place":"pleiades:226577","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"an English name Pleiades does not list"}
+{"form":"Macedonia","language":"en","state":"resolved","place":"pleiades:491656","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Nicopolis","language":"en","state":"resolved","place":"pleiades:216895","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"ad Istrum"}
+{"form":"Peloponnese","language":"en","state":"resolved","place":"pleiades:570577","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Philippopolis","language":"en","state":"resolved","place":"pleiades:216927","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Ravenna","language":"en","state":"resolved","place":"pleiades:393480","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Rhodes","language":"en","state":"resolved","place":"pleiades:590031","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Severus","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the emperor"}
+{"form":"Titus","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the name"}
+{"form":"Africa","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"a Latin note"}
+{"form":"Africani","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"adjective"}
+{"form":"Africanum","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Africanus"}
+{"form":"Alexandrinum","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"adjective"}
+{"form":"Aquileiam","language":"grc","state":"resolved","place":"pleiades:187290","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Carpis","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Latin note"}
+{"form":"Carthaginem","language":"grc","state":"resolved","place":"pleiades:314921","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Gordiani","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Latin note"}
+{"form":"Histricoe","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"adjective"}
+{"form":"Histrioe","language":"grc","state":"resolved","place":"pleiades:216839","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Ravennam","language":"grc","state":"resolved","place":"pleiades:393480","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Sane","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Latin \"indeed\""}
+{"form":"Titum","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Latin note"}
+{"form":"Ἀθηναῖος","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"an Athenian"}
+{"form":"Ἐπίδαμνον","language":"grc","state":"resolved","place":"pleiades:481818","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Πελοποννησίων","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the people"}
+{"form":"Πελοποννήσου","language":"grc","state":"resolved","place":"pleiades:570577","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Ῥόδος","language":"grc","state":"resolved","place":"pleiades:590031","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Σκύθαι","language":"grc","state":"resolved","place":"pleiades:60676","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}

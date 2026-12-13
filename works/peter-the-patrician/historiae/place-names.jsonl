@@ -1,0 +1,36 @@
+{"form":"Armenia","language":"en","state":"resolved","place":"pleiades:874350","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Arzanene","language":"en","state":"resolved","place":"pleiades:874367","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Carpi","language":"en","state":"resolved","place":"pleiades:216752","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Constantia","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Constantine's sister"}
+{"form":"Constantine","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the emperor"}
+{"form":"Dacia","language":"en","state":"resolved","place":"pleiades:207065","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Danube","language":"en","state":"resolved","place":"pleiades:226577","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Edessa","language":"en","state":"resolved","place":"pleiades:658457","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Euphrates","language":"en","state":"resolved","place":"pleiades:912849","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Iberia","language":"en","state":"resolved","place":"pleiades:863807","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Italy","language":"en","state":"resolved","place":"pleiades:1052","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"an English name Pleiades does not list"}
+{"form":"Langobardi","language":"en","state":"resolved","place":"pleiades:98996","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Marcomanni","language":"en","state":"resolved","place":"pleiades:118831","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Media","language":"en","state":"resolved","place":"pleiades:903080","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Moesia","language":"en","state":"resolved","place":"pleiades:992077","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"an English name Pleiades does not list"}
+{"form":"Nisibis","language":"en","state":"resolved","place":"pleiades:874623","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Pannonia","language":"en","state":"resolved","place":"pleiades:197425","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Persia","language":"en","state":"resolved","place":"pleiades:562111623","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"an English name Pleiades does not list"}
+{"form":"Quadi","language":"en","state":"resolved","place":"pleiades:128501","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Rome","language":"en","state":"resolved","place":"pleiades:423025","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Sophene","language":"en","state":"resolved","place":"pleiades:874707","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Sura","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Licinius Sura"}
+{"form":"Tigris","language":"en","state":"resolved","place":"pleiades:912964","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Trajan","language":"en","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the emperor"}
+{"form":"Zabdicene","language":"en","state":"resolved","place":"pleiades:874793","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Valesio","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"Valesius, an editor"}
+{"form":"Ἐδέσσῃ","language":"grc","state":"resolved","place":"pleiades:658457","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Εὐφράτην","language":"grc","state":"resolved","place":"pleiades:912849","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Ἰβηρίας","language":"grc","state":"resolved","place":"pleiades:863807","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Ἰβήρων","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the people"}
+{"form":"Ἰταλίας","language":"grc","state":"resolved","place":"pleiades:1052","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Νίσιβιν","language":"grc","state":"resolved","place":"pleiades:874623","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Πάρθοι","language":"grc","state":"not-a-place","by":{"model":"claude-opus-5-5","date":"2026-12-10"},"note":"the people"}
+{"form":"Ῥώμην","language":"grc","state":"resolved","place":"pleiades:423025","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Τίγριδι","language":"grc","state":"resolved","place":"pleiades:912964","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
+{"form":"Τίγριν","language":"grc","state":"resolved","place":"pleiades:912964","by":{"model":"claude-opus-5-5","date":"2026-12-10"}}
