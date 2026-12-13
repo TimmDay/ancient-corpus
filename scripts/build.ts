@@ -22,6 +22,7 @@ import {
   workPages,
 } from "../src/site/render.ts"
 import { catalogueEntries } from "../src/catalogue.ts"
+import { isMarkedName, readPlaceNames } from "../src/place-names.ts"
 import { readPlaceReferences } from "../src/place-references.ts"
 import {
   placePath,
@@ -83,6 +84,8 @@ export function build({ drafts = false, outDir = DIST } = {}): {
         [...new Set(text.passages.map((p) => p.locator))],
       ]),
     )
+    for (const name of readPlaceNames(work, () => readPlaces()))
+      if (isMarkedName(name) && name.place) referenced.add(name.place)
     for (const edition of editions) {
       for (const reference of readPlaceReferences(work, edition, () =>
         readPlaces(),

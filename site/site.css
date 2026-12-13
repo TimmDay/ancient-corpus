@@ -580,6 +580,12 @@ h1 {
   font-size: 1.05rem;
 }
 
+.places-line {
+  color: var(--muted);
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}
+
 .editions ul {
   list-style: none;
   padding: 0;

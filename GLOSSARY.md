@@ -5,7 +5,7 @@ A public reading reference of ancient texts: the full text of each Work, which o
 ## Language
 
 **Work**:
-A citable text identified by its author and title (e.g. Eutropius, *Breviarium historiae Romanae*), one per text regardless of language.
+A citable text identified by its author and title (e.g. Eutropius, _Breviarium historiae Romanae_), one per text regardless of language.
 _Avoid_: Book, source, text (for the whole thing)
 
 **Edition**:
@@ -73,6 +73,10 @@ _Avoid_: Location, site, toponym (for the identity)
 **Place reference**:
 A span of a Passage's text that names or points to a Place ("Amida", "the city"). It asserts nothing by itself.
 _Avoid_: Toponym, place name, mention
+
+**Name list**:
+A Work's verdict on each form a Place's name takes in its Editions ("Rome", "Romam", "Ῥώμην"): which Place it names, several it might name, or none. It is judged once per Work, and every occurrence of an accepted form becomes a Place reference, except where an Edition says that one occurrence is not a Place (Philippi the man).
+_Avoid_: Gazetteer (that is Pleiades), index, place-name list
 
 **Geographic claim**:
 A statement in a Passage about where Places lie relative to each other (a distance, a travel time, a direction, a border, one Place within another, a river's course), so it can be drawn on a map and checked against one. It is asserted when the narrator states it, reported when the narrator attributes it to others ("they say", "as Eratosthenes says"). A reported Claim still counts as the narrator's, since they chose to repeat it, and is also attributed to the named source where there is one.

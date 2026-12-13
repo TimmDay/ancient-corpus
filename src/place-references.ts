@@ -22,6 +22,8 @@ export type Resolution =
   | "unlocated"
   /** Not in Pleiades. */
   | "unidentified"
+  /** Not a Place here, though the Work's name list marks the form elsewhere: Philippi the man, not the city. */
+  | "not-a-place"
 
 export type PlaceReference = {
   locator: string
@@ -65,11 +67,15 @@ export function problemWith(
   if (reference.state === "ambiguous" && !(reference.candidates?.length ?? 0))
     return "an ambiguous reference needs its candidates"
   if (
-    !["resolved", "ambiguous", "unlocated", "unidentified"].includes(
-      reference.state,
-    )
+    ![
+      "resolved",
+      "ambiguous",
+      "unlocated",
+      "unidentified",
+      "not-a-place",
+    ].includes(reference.state)
   )
-    return `its state "${reference.state}" is not one of resolved, ambiguous, unlocated, unidentified`
+    return `its state "${reference.state}" is not one of resolved, ambiguous, unlocated, unidentified, not-a-place`
   for (const id of [reference.place, ...(reference.candidates ?? [])])
     if (id && !places.has(id)) return `its Place ${id} is not in the snapshot`
   return undefined
@@ -103,6 +109,13 @@ export function readPlaceReferences(
 export function isMarked(reference: PlaceReference): boolean {
   return reference.state === "resolved" && reference.explicit
 }
+
+/**
+ * Wraps a "not-a-place" reference's text while the name list is matched, so
+ * the list leaves it alone; removed before the page is written.
+ */
+export const NOT_A_PLACE_OPEN = "<x-not-place>"
+export const NOT_A_PLACE_CLOSE = "</x-not-place>"
 
 const escapeText = (text: string) =>
   text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -143,7 +156,9 @@ export function markPlaceReferences(
 ): Map<Passage, string[]> {
   const blocks = new Map(passages.map((p) => [p, [...p.blocks]]))
   const byLocator = new Map<string, PlaceReference[]>()
-  for (const reference of references.filter(isMarked))
+  for (const reference of references.filter(
+    (r) => isMarked(r) || r.state === "not-a-place",
+  ))
     byLocator.set(reference.locator, [
       ...(byLocator.get(reference.locator) ?? []),
       reference,
@@ -161,7 +176,7 @@ export function markPlaceReferences(
       block: number
       at: number
       text: string
-      place: PlaceId
+      place?: PlaceId
     }[] = []
     for (const reference of wanted) {
       const hits = parts.flatMap((part) =>
@@ -187,7 +202,7 @@ export function markPlaceReferences(
       edits.push({
         ...hit,
         text: reference.text,
-        place: reference.place as PlaceId,
+        place: reference.state === "not-a-place" ? undefined : reference.place,
       })
     }
     const spots = new Set(
@@ -203,9 +218,12 @@ export function markPlaceReferences(
       const html = list?.[block]
       if (!list || html === undefined) continue
       const length = escapeText(text).length
+      const span = html.slice(at, at + length)
       list[block] =
         html.slice(0, at) +
-        `<button type="button" class="place-ref" data-place="${place}">${html.slice(at, at + length)}</button>` +
+        (place
+          ? `<button type="button" class="place-ref" data-place="${place}">${span}</button>`
+          : `${NOT_A_PLACE_OPEN}${span}${NOT_A_PLACE_CLOSE}`) +
         html.slice(at + length)
     }
   }
